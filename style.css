@@ -1,0 +1,100 @@
+:root {
+    --primary-color: #2D6CDF; /* Bleu principal du design */
+    --secondary-color: #1A202C;
+    --text-color: #4A5568;
+    --bg-color: #F7FAFC;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    margin: 0;
+    color: var(--text-color);
+    background-color: var(--bg-color);
+}
+
+/* Header & Nav */
+header {
+    padding: 20px 10%;
+    background: white;
+}
+
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    font-size: 24px;
+    font-weight: bold;
+    color: var(--secondary-color);
+}
+
+.logo span { color: var(--primary-color); }
+
+nav ul {
+    list-style: none;
+    display: flex;
+    gap: 30px;
+}
+
+nav ul li a {
+    text-decoration: none;
+    color: var(--text-color);
+    font-weight: 500;
+}
+
+.btn-rdv {
+    background: var(--primary-color);
+    color: white;
+    padding: 10px 25px;
+    border-radius: 50px;
+    text-decoration: none;
+}
+
+/* Hero Section */
+.hero {
+    display: flex;
+    align-items: center;
+    padding: 80px 10%;
+    gap: 50px;
+}
+
+.hero-content h1 {
+    font-size: 3.5rem;
+    line-height: 1.2;
+    color: var(--secondary-color);
+}
+
+.hero-content h1 span { color: var(--primary-color); }
+
+.hero-content p {
+    font-size: 1.1rem;
+    margin: 25px 0;
+}
+
+.hero-buttons {
+    display: flex;
+    gap: 20px;
+}
+
+.btn-primary {
+    background: var(--primary-color);
+    color: white;
+    padding: 15px 30px;
+    border-radius: 8px;
+    text-decoration: none;
+}
+
+.btn-secondary {
+    border: 2px solid var(--primary-color);
+    color: var(--primary-color);
+    padding: 15px 30px;
+    border-radius: 8px;
+    text-decoration: none;
+}
+
+.hero-image img {
+    max-width: 100%;
+    border-radius: 20px;
+}
